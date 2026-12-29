@@ -1,0 +1,17 @@
+{
+  "customerName": "Ramesh",
+  "whatsappNumber": "9876543210",
+  "items": [
+    {
+      "productId": "CP-1798463388263-38KYCKG",
+      "name": "saree",
+      "size": "-",
+      "mrp": 0,
+      "sellingPrice": 1150,
+      "purchasePrice": 1000,
+      "quantity": 1,
+      "total": 1150,
+      "isCustom": false
+    }
+  ]
+}
