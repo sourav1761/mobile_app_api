@@ -1,8 +1,0 @@
-{
-  "customerName": "Priya",
-  "whatsappNumber": "9876543210",
-  "items": [
-    { "name": "Clutcher", "size": "-", "mrp": 50, "sellingPrice": 35, "purchasePrice": 0, "quantity": 2, "total": 70, "isCustom": true },
-    { "name": "Soap",     "size": "-", "mrp": 30, "sellingPrice": 25, "purchasePrice": 0, "quantity": 1, "total": 25, "isCustom": true }
-  ]
-}
